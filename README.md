@@ -1,3 +1,5 @@
+> **Prototype on sample data.** All figures, charts and predictions in this dashboard use sample data to demonstrate the concept. They do not describe real conservancies or real wildlife.
+
 # Conservation Intelligence Dashboard
 
 A modern conservation-tech dashboard for wildlife conservancies in Kenya. It demonstrates executive KPIs, geospatial intelligence, ranger operations, tourism analytics, climate monitoring, machine learning predictions, and a data engineering pipeline.
